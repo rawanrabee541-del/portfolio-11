@@ -1,0 +1,71 @@
+/* تنسيق الخلفية والنص الأساسي */
+body {
+    background-color: #f0f8ff; /* لون سماوي فاتح */
+    font-family: 'Arial', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    text-align: center;
+}
+
+/* تنسيق بطاقة التهنئة */
+.birthday-card {
+    background-color: #ffffff;
+    border-radius: 20px;
+    padding: 40px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    max-width: 90%;
+    transform: scale(0.9);
+    transition: transform 0.5s;
+}
+
+/* تنسيق العنوان */
+h1 {
+    color: #ff69b4; /* لون وردي ساخن */
+    font-size: 2.5em;
+    margin-bottom: 15px;
+}
+
+/* تنسيق العداد التنازلي */
+#countdown {
+    font-size: 1.5em;
+    color: #4b0082; /* لون بنفسجي */
+    font-weight: bold;
+    margin: 20px 0;
+}
+
+/* تنسيق زر المفاجأة */
+#surpriseBtn {
+    background-color: #ffd700; /* لون ذهبي */
+    color: #333;
+    border: none;
+    padding: 12px 25px;
+    font-size: 1.1em;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.2s;
+    margin-top: 15px;
+}
+
+#surpriseBtn:hover {
+    background-color: #ffb84d;
+    transform: scale(1.05);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

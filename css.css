@@ -1,6 +1,6 @@
 /* تنسيق الخلفية والنص الأساسي */
 body {
-    background-color: #f0f8ff; /* لون سماوي فاتح */
+    background-color: #ffffff; /* لون سماوي فاتح */
     font-family: 'Arial', sans-serif;
     display: flex;
     justify-content: center;
@@ -12,10 +12,10 @@ body {
 
 /* تنسيق بطاقة التهنئة */
 .birthday-card {
-    background-color: #ffffff;
+    background-color: #ffc4c4;
     border-radius: 20px;
     padding: 40px;
-    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    box-shadow: 0 10px 30px rgba(109, 66, 3, 0.2);
     max-width: 90%;
     transform: scale(0.9);
     transition: transform 0.5s;
@@ -23,7 +23,7 @@ body {
 
 /* تنسيق العنوان */
 h1 {
-    color: #ff69b4; /* لون وردي ساخن */
+    color: #ffe9f4; /* لون وردي ساخن */
     font-size: 2.5em;
     margin-bottom: 15px;
 }
@@ -31,7 +31,7 @@ h1 {
 /* تنسيق العداد التنازلي */
 #countdown {
     font-size: 1.5em;
-    color: #4b0082; /* لون بنفسجي */
+    color: #d6b3f0; /* لون بنفسجي */
     font-weight: bold;
     margin: 20px 0;
 }
